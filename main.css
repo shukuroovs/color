@@ -1,0 +1,113 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 100%;
+    max-width: 1320px;
+    margin: 0 auto;
+}
+
+.header-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 20px;
+    margin-bottom: 79px;
+}
+
+.go {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 70px;
+
+    font-family: sans-serif;
+}
+.log {
+    font-family: sans-serif;
+    margin-right: 570px;
+}
+
+.rang {
+    font-size: 15px;
+    background-color: orange;
+    border: none;
+    border-radius: 5px;
+    width: 100px;
+    height: 30px;
+}
+
+.qora {
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    width: 100px;
+    height: 30px;
+    font-size: 15px;
+}
+
+.ul-li {
+    display: flex;
+    align-items: center;
+    gap: 21px;
+}
+
+body {
+    background-color: #C4B5A5;
+}
+
+.section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.section-wrapper {
+    width: 426px;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: space-between;
+    height: 432px;
+}
+
+.img {
+    width: 736px;
+}
+
+.kopy {
+    font-family: sans-serif;
+font-weight: 700;
+font-size: 36px;
+line-height: 155%;
+letter-spacing: 0%;
+}
+
+.age {
+    font-family: sans-serif;
+font-weight: 500;
+font-size: 16px;
+line-height: 200%;
+letter-spacing: 0%;
+}
+
+.font {
+    width: 192px;
+    height: 53px;
+    border: none;
+    border-radius: 40px;
+    background-color: #FA8305;
+    font-family: sans-serif;
+font-weight: 500;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+}
+
+.logo-white {
+    display: none;
+}
